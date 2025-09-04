@@ -1,0 +1,19 @@
+{
+"name": "soundness-poc-frontend",
+"private": true,
+"version": "0.1.0",
+"type": "module",
+"scripts": {
+"dev": "vite",
+"build": "vite build",
+"preview": "vite preview --port 5173"
+},
+"dependencies": {
+"ethers": "^6.13.2",
+"react": "^18.3.1",
+"react-dom": "^18.3.1"
+},
+"devDependencies": {
+"vite": "^5.4.0"
+}
+}

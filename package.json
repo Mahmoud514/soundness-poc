@@ -1,0 +1,18 @@
+{
+"name": "soundness-poc",
+"private": true,
+"version": "0.1.0",
+"scripts": {
+"build": "hardhat compile",
+"node": "hardhat node",
+"deploy:local": "hardhat run scripts/deploy.js --network hardhat",
+"deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+"frontend": "cd frontend && npm run dev"
+},
+"devDependencies": {
+"@nomicfoundation/hardhat-toolbox": "^5.0.0",
+"@openzeppelin/contracts": "^5.0.2",
+"dotenv": "^16.4.5",
+"hardhat": "^2.22.6"
+}
+}
