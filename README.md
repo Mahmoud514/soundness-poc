@@ -8,21 +8,37 @@ Users can connect their wallet and claim tokens **only once**.
 ## 📂 Project Structure
 
 soundness-poc/
+
 ├─ contracts/
+
 │ └─ AirdropToken.sol
+
 ├─ scripts/
+
 │ └─ deploy.js
+
 ├─ frontend/
+
 │ ├─ index.html
+
 │ ├─ package.json
+
 │ ├─ vite.config.js
+
 │ └─ src/
+
 │ ├─ App.jsx
+
 │ ├─ main.jsx
+
 │ └─ config.js
+
 ├─ hardhat.config.js
+
 ├─ package.json
+
 ├─ .env.example
+
 └─ README.md
 
 
@@ -134,32 +150,3 @@ Whitelists
 Token distribution logic
 
 Dashboard with user history
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
